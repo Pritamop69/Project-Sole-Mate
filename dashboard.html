@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <title>Dashboard</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+</head>
+
+<body class="bg-[#0B1620] text-white">
+
+<div class="flex min-h-screen">
+
+    <!-- SIDEBAR -->
+    <aside class="w-64 bg-[#18232D] p-6 flex flex-col justify-between">
+
+        <!-- Top Section -->
+        <div>
+
+            <!-- Logo -->
+            <div class="flex items-center gap-3 mb-12">
+                <div class="w-9 h-9 bg-orange-500 rounded-full flex items-center justify-center">
+                    <img src="./Images/sneaker 1.png" class="w-5 h-5 object-contain">
+                </div>
+                <span class="text-xl font-semibold">SoleMate</span>
+            </div>
+
+            <!-- Menu -->
+            <nav class="space-y-3 text-gray-400">
+
+                <a href="#"
+                   class="block px-4 py-3 rounded-xl bg-[#0B1620] text-blue-400">
+                    Dashboard
+                </a>
+
+                <a href="#" class="block px-4 py-3 rounded-xl hover:bg-[#132F44] transition">
+                    Products
+                </a>
+
+                <a href="#" class="block px-4 py-3 rounded-xl hover:bg-[#132F44] transition">
+                    Orders
+                </a>
+
+                <a href="#" class="block px-4 py-3 rounded-xl hover:bg-[#132F44] transition">
+                    Customers
+                </a>
+
+                <a href="#" class="block px-4 py-3 rounded-xl hover:bg-[#132F44] transition">
+                    Analytics
+                </a>
+
+                <a href="#" class="block px-4 py-3 rounded-xl hover:bg-[#132F44] transition">
+                    Settings
+                </a>
+
+            </nav>
+        </div>
+
+        <!-- Profile Section -->
+        <div class="border-t border-white/90 pt-6">
+            <div class="flex items-center gap-3">
+                <img src="./Images/Ellipse 19.png" class="w-10 h-10 rounded-full">
+                <div>
+                    <p class="font-medium">Alex Grim</p>
+                    <p class="text-xs text-gray-400">alex@example.com</p>
+                </div>
+            </div>
+
+            <button class="mt-4 text-sm text-gray-400 hover:text-white transition">
+                Log out
+            </button>
+        </div>
+
+    </aside>
+
+
+    <!-- Main Section -->
+    <main class="flex-1 p-10 space-y-10">
+
+        <!-- Top Bar -->
+        <div class="flex justify-between items-center">
+
+            <!-- Search Icon -->
+            
+            <input type="text"
+                   placeholder="Search orders, products..."
+                   class="bg-[#18232D] pl-12 px-5 py-3 rounded-xl w-96 outline-none text-sm placeholder-gray-400">
+
+            <div class="flex items-center gap-4">
+                <div class="w-9 h-9 bg-[#122938] rounded-xl"></div>
+                <div class="w-9 h-9 bg-[#122938] rounded-xl"></div>
+                <img src="./Images/Ellipse 19.png" class="w-10 h-10 rounded-full">
+            </div>
+
+        </div>
+
+
+        <!-- Heading -->
+        <div>
+            <h1 class="text-3xl font-semibold mb-1">Dashboard</h1>
+            <p class="text-gray-400 text-sm">
+                Welcome back, here's a look at your store's performance.
+            </p>
+        </div>
+
+
+        <!-- Stats Cards -->
+        <div class="grid grid-cols-4 gap-6">
+
+            <div class="bg-[#0B1620] p-6 rounded-lg border border-white/15">
+                <p class="text-gray-200 text-bold">Total Sales</p>
+                <h2 class="text-3xl font-bold mt-2">$128,450</h2>
+                <p class="text-green-400 text-sm mt-1">+12.5%</p>
+            </div>
+
+            <div class="bg-[#0B1620] p-6 rounded-lg border border-white/15">
+                <p class="text-gray-200 text-bold">Average Order Value</p>
+                <h2 class="text-3xl font-bold mt-2">$112.50</h2>
+                <p class="text-red-700 text-sm mt-1">-1.2%</p>
+            </div>
+
+            <div class="bg-[#0B1620] p-6 rounded-lg border border-white/15">
+                <p class="text-gray-200 text-bold">New Customers</p>
+                <h2 class="text-3xl font-bold mt-2">1,204</h2>
+                <p class="text-green-400 text-sm mt-1">+8.0%</p>
+            </div>
+
+            <div class="bg-[#0B1620] p-6 rounded-lg border border-white/15">
+                <p class="text-gray-200 text-bold">Total Orders</p>
+                <h2 class="text-3xl font-bold mt-2">4,890</h2>
+                <p class="text-green-400 text-sm mt-1">+5.4%</p>
+            </div>
+
+        </div>
+
+
+        <!-- Charts -->
+        <div class="grid grid-cols-3 gap-6">
+
+            <div class="col-span-2 bg-[#0F2A3E] p-6 rounded-2xl border border-white/10">
+                <canvas id="salesChart"></canvas>
+            </div>
+
+            <div class="bg-[#0F2A3E] p-6 rounded-2xl border border-white/10 flex items-center justify-center">
+                <canvas id="pieChart"></canvas>
+            </div>
+        </div>
+    </main>
+</div>
+
+<!-- Footer Section -->
+    <footer class="grid grid-cols-3 gap-6 mt-10">
+
+        <!-- Recent Orders -->
+        <div class="col-span-2 bg-[#0B1620] p-8 rounded-2xl border border-white/15">
+
+            <h4 class="text-lg font-semibold mb-6">Recent Orders</h4>
+
+            <table class="w-full text-sm text-left">
+                <thead class="text-gray-400 border-b border-white/10">
+                    <tr>
+                        <th class="pb-3">Order ID</th>
+                        <th class="pb-3">Customer</th>
+                        <th class="pb-3">Date</th>
+                        <th class="pb-3">Status</th>
+                        <th class="pb-3 text-right">Total</th>
+                    </tr>
+                </thead>
+
+                <tbody class="divide-y divide-white/5">
+
+                    <tr class="hover:bg-[#112E42]/40 transition">
+                        <td class="py-4 text-blue-400 cursor-pointer">#34567</td>
+                        <td>Jane Cooper</td>
+                        <td class="text-gray-400">Oct 24, 2025</td>
+                        <td class="text-green-400">Shipped</td>
+                        <td class="text-right">$145.50</td>
+                    </tr>
+
+                    <tr class="hover:bg-[#112E42]/40 transition">
+                        <td class="py-4 text-blue-400 cursor-pointer">#34568</td>
+                        <td>Wade Warren</td>
+                        <td class="text-gray-400">Oct 23, 2025</td>
+                        <td class="text-yellow-400">Processing</td>
+                        <td class="text-right">$89.90</td>
+                    </tr>
+
+                    <tr class="hover:bg-[#112E42]/40 transition">
+                        <td class="py-4 text-blue-400 cursor-pointer">#34569</td>
+                        <td>Esther Howard</td>
+                        <td class="text-gray-400">Oct 20, 2025</td>
+                        <td class="text-green-400">Shipped</td>
+                        <td class="text-right">$110.99</td>
+                    </tr>
+
+                    <tr class="hover:bg-[#112E42]/40 transition">
+                        <td class="py-4 text-blue-400 cursor-pointer">#34570</td>
+                        <td>Cameron Williamson</td>
+                        <td class="text-gray-400">Oct 22, 2025</td>
+                        <td class="text-red-400">Canceled</td>
+                        <td class="text-right">$155.50</td>
+                    </tr>
+
+                    <tr class="hover:bg-[#112E42]/40 transition">
+                        <td class="py-4 text-blue-400 cursor-pointer">#34571</td>
+                        <td>Brooklyn Simmons</td>
+                        <td class="text-gray-400">Oct 27, 2025</td>
+                        <td class="text-green-400">Shipped</td>
+                        <td class="text-right">$195.80</td>
+                    </tr>
+
+                </tbody>
+            </table>
+        </div>
+
+
+        <!-- Low Stock Levels -->
+        <div class="bg-[#0B1620] p-8 rounded-2xl border border-white/15">
+
+            <h4 class="text-lg font-semibold mb-6">Low Stock Levels</h4>
+
+            <div class="space-y-6">
+
+                <!-- Item 1 -->
+                <div class="flex items-center gap-4">
+                    <img src="./Images/Row2 Card3.png" class="w-14 h-14 rounded-lg bg-white p-2">
+                    <div class="flex-1">
+                        <p class="font-medium text-bold">Nike Air Force 1</p>
+                        <p class="text-bold text-gray-400">SKU: 852654-001</p>
+                        <p class="text-xs text-red-400 mt-1">5 units left</p>
+                    </div>
+                </div>
+
+                <!-- Item 2 -->
+                <div class="flex items-center gap-4">
+                    <img src="./Images/Row2 Card2.png" class="w-14 h-14 rounded-lg bg-white p-2">
+                    <div class="flex-1">
+                        <p class="font-medium text-bold">Nike Air Max</p>
+                        <p class="text-bold text-gray-400">SKU: 852654-001</p>
+                        <p class="text-xs text-red-400 mt-1">5 units left</p>
+                    </div>
+                </div>
+
+                <!-- Item 3 -->
+                <div class="flex items-center gap-4">
+                    <img src="./Images/Puma Suede.png" class="w-14 h-14 rounded-lg bg-white p-2">
+                    <div class="flex-1">
+                        <p class="font-medium text-bold">StreetFlex</p>
+                        <p class="text-bold text-gray-400">SKU: 852654-001</p>
+                        <p class="text-xs text-yellow-400 mt-1">8 units left</p>
+                    </div>
+                </div>
+
+                <!-- Item 4 -->
+                <div class="flex items-center gap-4">
+                    <img src="./Images/Row1 Card3.png" class="w-14 h-14 rounded-lg bg-white p-2">
+                    <div class="flex-1">
+                        <p class="font-medium text-bold">SkyRunner</p>
+                        <p class="text-bold text-gray-400">SKU: 852654-001</p>
+                        <p class="text-xs text-yellow-400 mt-1">10 units left</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </div>
+
+    </footer>
+
+</body>
+
+</html>

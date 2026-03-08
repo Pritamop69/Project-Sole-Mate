@@ -1,0 +1,927 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoleMate</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/brands.min.css"
+        integrity="sha512-WxpJXPm/Is1a/dzEdhdaoajpgizHQimaLGL/QqUIAjIihlQqlPQb1V9vkGs9+VzXD7rgI6O+UsSKl4u5K36Ydw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/brands.min.css"
+        integrity="sha512-WxpJXPm/Is1a/dzEdhdaoajpgizHQimaLGL/QqUIAjIihlQqlPQb1V9vkGs9+VzXD7rgI6O+UsSKl4u5K36Ydw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/fontawesome.min.css"
+        integrity="sha512-M5Kq4YVQrjg5c2wsZSn27Dkfm/2ALfxmun0vUE3mPiJyK53hQBHYCVAtvMYEC7ZXmYLg8DVG4tF8gD27WmDbsg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/regular.min.css"
+        integrity="sha512-x3gns+l9p4mIK7vYLOCUoFS2P1gavFvnO9Its8sr0AkUk46bgf9R51D8xeRUwCSk+W93YbXWi19BYzXDNBH5SA=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/solid.min.css"
+        integrity="sha512-EHa6vH03/Ty92WahM0/tet1Qicl76zihDCkBnFhN3kFGQkC+mc86d7V+6y2ypiLbk3h0beZAGdUpzfMcb06cMg=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+</head>
+
+<body class="bg-[#14423B]">
+
+    <header>
+        <!-- Navbar -->
+        <div class="w-full flex justify-center pt-6">
+            <div
+                class="bg-white/90 backdrop-blur-md shadow-lg rounded-full px-8 py-4 w-[90%] max-w-6xl flex items-center justify-between relative z-50">
+
+                <!-- Logo + Brand -->
+                <div class="flex items-center gap-2">
+
+                    <div class="w-9 h-9 bg-orange-500 rounded-full flex items-center justify-center">
+                        <img src="./Images/sneaker 1.png" alt="Logo Icon" class="w-6 h-6 object-contain">
+                    </div>
+
+                    <span class="font-semibold text-lg ml-1 text-gray-900">
+                        SoleMate
+                    </span>
+                </div>
+
+                <!-- Nav Items -->
+                <nav class="hidden md:flex items-center gap-8 text-gray-800 font-medium">
+                    <a href="./index.html" class="nav-link hover:text-orange-500 transition duration-300">Home</a>
+                    <a href="shop.html" target="_blank" class="hover:text-orange-500 transition duration-300">Shop</a>
+                    <a href="./productdetails.html" target="_blank"
+                        class="hover:text-orange-500 transition duration-300">Product
+                        Details</a>
+                    <a href="./cart.html" target="_blank" class="hover:text-orange-500 transition duration-300">Cart</a>
+                    <a href="./login.html" target="_blank"
+                        class="hover:text-orange-500 transition duration-300">Login</a>
+                </nav>
+
+                <!-- Right Icons -->
+                <div class="flex items-center gap-4">
+
+                    <!-- Search -->
+                    <div
+                        class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center mr-3 hover:bg-gray-200 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="w-5 h-5 text-gray-600">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="m21 21-4.35-4.35m0 0A7.5 7.5 0 1 0 5.4 5.4a7.5 7.5 0 0 0 11.25 11.25Z" />
+                        </svg>
+                    </div>
+
+                    <!-- Heart -->
+                    <div
+                        class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center ml-2 hover:bg-gray-200 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="w-5 h-5 text-gray-600">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M21.75 8.25c0-2.485-2.015-4.5-4.5-4.5-1.74 0-3.24.99-4.02 2.43a4.48 4.48 0 0 0-4.02-2.43c-2.485 0-4.5 2.015-4.5 4.5 0 7.5 8.52 12 8.52 12s8.52-4.5 8.52-12Z" />
+                        </svg>
+                    </div>
+
+                    <!-- Lock -->
+                    <div
+                        class="w-10 h-10 bg-gray-100 rounded-full flex items-center justify-center mr-5 hover:bg-gray-200 transition">
+                        <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                            stroke="currentColor" class="w-5 h-5 text-gray-600">
+                            <path stroke-linecap="round" stroke-linejoin="round"
+                                d="M16.5 10.5V7.875a4.5 4.5 0 1 0-9 0V10.5m-.75 0h10.5a.75.75 0 0 1 .75.75v8.25a.75.75 0 0 1-.75.75H6.75a.75.75 0 0 1-.75-.75v-8.25a.75.75 0 0 1 .75-.75Z" />
+                        </svg>
+                    </div>
+
+                    <!-- Profile Dropdown Wrapper -->
+                    <div class="relative">
+
+                        <div class="relative">
+
+                            <div id="profileDropdownBtn" class="flex items-center gap-2 cursor-pointer">
+
+                                <div class="w-10 h-10 rounded-full border-4 border-yellow-500 overflow-hidden">
+                                    <img src="./Images/Ellipse 4.png" class="w-full h-full object-cover">
+                                </div>
+
+                                <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24"
+                                    stroke-width="1.5" stroke="currentColor"
+                                    class="w-5 h-5 text-gray-600 transition-transform duration-300" id="dropdownArrow">
+                                    <path stroke-linecap="round" stroke-linejoin="round"
+                                        d="M19.5 8.25 12 15.75 4.5 8.25" />
+                                </svg>
+                            </div>
+
+                            <div id="profileDropdownMenu"
+                                class="absolute left-3 mt-4 w-35 bg-white rounded-[6px] shadow-lg origin-top transition-all duration-300 ease-out overflow-hidden z-50 opacity-0 scale-y-0 transform">
+
+                                <a href="./dashboard.html" target="_blank" rel="noopener noreferrer"
+                                    class="block px-7 py-9 mr-2 text-gray-900 hover:bg-gray-200 cursor-pointer">
+                                    Dashboard
+                                </a>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Banner Section -->
+        <div
+            class="absolute inset-0 pointer-events-none bg-[linear-gradient(rgba(255,255,255,0.03)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.05)_1px,transparent_1px)] bg-[size:30px_30px]">
+        </div>
+
+        <section class="relative overflow-hidden">
+
+            <div class="flex flex-1 items-center w-full max-w-7xl mx-auto px-4 md:px-10 min-h-screen">
+
+
+                <!-- Grid Overlay -->
+                <div class="absolute inset-0 pointer-events-none">
+                </div>
+
+                <!-- Left Content -->
+                <div class="w-full md:w-1/2 text-white space-y-8 relative z-10">
+
+                    <h1 class="text-4xl md:text-6xl font-semibold leading-tight tracking-tight">
+                        Walk with style, step <br>
+                        with Confidence
+                    </h1>
+
+                    <p class="text-gray-300 text-lg leading-relaxed max-w-lg">
+                        Discover the perfect blend of style, comfort and quality.
+                        Our exclusive collection is designed to elevate your every step.
+                    </p>
+
+                    <!-- Buttons -->
+                    <div class="flex items-center gap-4 flex-wrap">
+
+                        <!-- Shop Button -->
+                        <button
+                            class="px-6 py-3 rounded-full text-white bg-orange-500 hover:bg-orange-600 transition duration-300">
+                            Shop Now
+                        </button>
+
+                        <!-- Browse Button -->
+                        <button
+                            class="px-6 py-3 rounded-full border border-white-600 text-white hover:text-orange-600 transition duration-300">
+                            Browse Shoes
+                        </button>
+
+                    </div>
+
+                </div>
+
+                <!-- Right Image -->
+                <div class="hidden md:flex w-1/2 justify-end relative z-10">
+                    <img src="./Images/—Pngtree—green men s sport shose_16442123 1.png" alt="Sneakers"
+                        class="w-[550px] lg:w-[650px] object-contain drop-shadow-[0_30px_60px_rgba(0,0,0,0.6)]">
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Popular Products -->
+        <section class="bg-gray-100 py-20">
+
+            <div class="max-w-7xl mx-auto px-6">
+
+                <!-- Section Header -->
+                <div class="flex items-center justify-between mb-12">
+
+                    <h2 class="text-3xl md:text-4xl font-semibold text-gray-800">
+                        Our Popular Products
+                    </h2>
+
+                    <button
+                        class="px-6 py-2 rounded-full border border-gray-400 text-black hover:bg-black hover:text-white transition duration-300 flex items-center gap-2">
+                        Explore More →
+                    </button>
+
+                </div>
+
+                <!-- Products Grid -->
+                <div class="grid grid-row-1 md:grid-cols-3 gap-8">
+
+                    <!-- Card 1 -->
+                    <div
+                        class="product-card bg-gray-200 rounded-2xl p-8 shadow-sm transition-all duration-300 relative cursor-pointer">
+
+                        <!-- Heart Icon -->
+                        <div
+                            class="absolute top-6 right-6 w-9 h-9 bg-gray-100 rounded-full flex items-center justify-center heart">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-5 h-5 text-gray-600">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21.75 8.25c0-2.485-2.015-4.5-4.5-4.5-1.74 0-3.24.99-4.02 2.43a4.48 4.48 0 0 0-4.02-2.43c-2.485 0-4.5 2.015-4.5 4.5 0 7.5 8.52 12 8.52 12s8.52-4.5 8.52-12Z" />
+                            </svg>
+                        </div>
+
+                        <h3 class="font-semibold text-lg text-gray-800 title">Reebok Nano</h3>
+                        <p class="text-sm text-gray-400 mb-4 subtitle">01 COLOR</p>
+
+                        <img src="./Images/Reebok Nano Shoe.png"
+                            class="product-image mx-auto w-52 object-contain transition-all duration-500 rotate-0"
+                            alt="Reebok">
+
+                        <!-- Price Row -->
+                        <div class="flex items-center justify-between mt-4">
+
+                            <div>
+                                <span class="font-semibold text-lg text-gray-800 price">$134.00</span>
+                                <div class="flex items-center gap-1 text-lg text-gray-500">
+                                    <p class="text-yellow-500">★</p>
+                                    <span>4.5 (123)</span>
+                                </div>
+                            </div>
+
+                            <button
+                                class="px-6 py-2 mt-2 rounded-full border border-gray-400 text-gray-700 hover:bg-white transition flex items-center gap-2">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                    <!-- Card 2 -->
+                    <div
+                        class="product-card bg-gray-200 rounded-2xl p-8 shadow-sm transition-all duration-300 relative cursor-pointer">
+
+                        <!-- Heart Icon -->
+                        <div
+                            class="absolute top-6 right-6 w-9 h-9 bg-gray-100 rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-5 h-5 text-gray-600">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21.75 8.25c0-2.485-2.015-4.5-4.5-4.5-1.74 0-3.24.99-4.02 2.43a4.48 4.48 0 0 0-4.02-2.43c-2.485 0-4.5 2.015-4.5 4.5 0 7.5 8.52 12 8.52 12s8.52-4.5 8.52-12Z" />
+                            </svg>
+                        </div>
+
+                        <!-- Title -->
+                        <h3 class="font-semibold text-lg text-gray-800 title">
+                            Puma RS-X
+                        </h3>
+
+                        <!-- Subtitle -->
+                        <p class="text-sm text-gray-400 mb-4 subtitle">
+                            01 COLOR
+                        </p>
+
+                        <!-- Image -->
+                        <img src="./Images/Puma Rs-X Shoe.png"
+                            class="product-image mx-auto w-52 object-contain transition-all duration-500 rotate-0"
+                            alt="Puma RS-X">
+
+                        <!-- Price Row -->
+                        <div class="flex items-center justify-between mt-4">
+
+                            <div>
+                                <span class="font-semibold text-lg text-gray-800 price">$134.00</span>
+                                <div class="flex items-center gap-1 text-lg text-gray-500">
+                                    <p class="text-yellow-500">★</p>
+                                    <span>4.5 (123)</span>
+                                </div>
+                            </div>
+
+                            <button
+                                class="px-6 py-2 mt-2 rounded-full border border-gray-400 text-gray-700 hover:bg-white transition flex items-center gap-2">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+                    <!-- Card 3 -->
+                    <div
+                        class="product-card bg-gray-200 rounded-2xl p-8 shadow-sm transition-all duration-300 relative cursor-pointer">
+
+                        <!-- Heart Icon -->
+                        <div
+                            class="absolute top-6 right-6 w-9 h-9 bg-gray-100 rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-5 h-5 text-gray-600">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21.75 8.25c0-2.485-2.015-4.5-4.5-4.5-1.74 0-3.24.99-4.02 2.43a4.48 4.48 0 0 0-4.02-2.43c-2.485 0-4.5 2.015-4.5 4.5 0 7.5 8.52 12 8.52 12s8.52-4.5 8.52-12Z" />
+                            </svg>
+                        </div>
+
+                        <h3 class="font-semibold text-lg text-gray-800">Puma Suede</h3>
+                        <p class="text-sm text-gray-400 mb-4">01 COLOR</p>
+
+                        <img src="./Images/Puma Suede.png" class="mx-auto mb-12 w-40 object-contain" alt="Puma Suede">
+
+                        <div class="flex items-center justify-between mt-4">
+
+                            <div>
+                                <span class="font-semibold text-lg text-gray-800 price">$134.00</span>
+                                <div class="flex items-center gap-1 text-lg text-gray-500">
+                                    <p class="text-yellow-500">★</p>
+                                    <span>4.5 (123)</span>
+                                </div>
+                            </div>
+
+                            <button
+                                class="px-6 py-2 mt-6 rounded-full border border-gray-400 text-gray-700 hover:bg-white transition flex items-center gap-2">
+                                Add to Cart
+                            </button>
+
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Best Shoes Collection -->
+        <section class="bg-[#F4F4F4] py-8">
+
+            <div class="max-w-7xl mx-auto px-6 mb-6">
+
+                <!-- Section Header -->
+                <div class="flex items-center justify-between mb-12">
+
+                    <h2 class="text-3xl md:text-4xl font-semibold text-gray-800">
+                        Best Shoes Collection
+                    </h2>
+
+                    <button
+                        class="px-6 py-2 rounded-full border border-gray-400 text-black hover:bg-black hover:text-white transition duration-300 flex items-center gap-2">
+                        Explore More →
+                    </button>
+
+                </div>
+
+                <!-- Grid Layout -->
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+
+                    <!-- Left Image -->
+                    <div
+                        class="bg-gray-200 rounded-2xl p-6 flex items-center justify-center overflow-hidden hover:shadow-md transition duration-300">
+
+                        <img src="./Images/Busket Ball Player.png" alt="Basketball Player"
+                            class="h-[350px] object-contain transition-transform duration-500 ease-in-out hover:scale-110">
+
+                    </div>
+
+                    <div class="flex flex-col gap-8">
+
+                        <!-- Top Promo Card -->
+                        <div
+                            class="relative bg-white rounded-2xl overflow-hidden h-[200px] hover:shadow-md transition relative">
+
+                            <img src="./Images/Sign-up & Get.png" class="absolute inset-0 w-full h-full object-cover"
+                                alt="Promo">
+
+                        </div>
+
+                        <!-- Bottom Shoe -->
+                        <div
+                            class="bg-gray-200 rounded-2xl p-6 flex items-center justify-center h-[170px] hover:shadow-md transition relative">
+                            <img src="./Images/avglo9y8b.png" alt="Grey Shoe" class="h-full object-contain">
+                        </div>
+
+                    </div>
+
+                    <!-- Right Image -->
+                    <div
+                        class="bg-gray-200 rounded-2xl p-6 flex items-center justify-center overflow-hidden hover:shadow-md transition duration-300">
+
+                        <img src="./Images/Pair Shoes.png" alt="Colorful Shoes"
+                            class="h-[400px] object-contain transition-transform duration-500 ease-in-out hover:scale-110">
+
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Our Latest Products -->
+        <section class="bg-[#F4F4F4] py-24">
+
+            <div class="max-w-7xl mx-auto px-6">
+
+                <!-- Section Header -->
+                <div class="flex items-center justify-between mb-12">
+                    <h2 class="text-3xl md:text-4xl font-semibold text-gray-800">
+                        Our Latest Products
+                    </h2>
+
+                    <button
+                        class="px-6 py-2 rounded-full border border-gray-400 text-black hover:bg-black hover:text-white transition duration-300 flex items-center gap-2">
+                        Explore More →
+                    </button>
+                </div>
+
+                <!-- Products Grid -->
+                <div class="grid grid-row-1 md:grid-cols-3 gap-8 items-stretch">
+
+                    <!-- Product Card -->
+                    <!-- First Row Card 1-->
+                    <div class="bg-gray-200 rounded-2xl p-8 shadow-sm hover:shadow-md transition relative">
+
+                        <!-- Heart -->
+                        <div
+                            class="absolute top-6 right-6 w-9 h-9 bg-gray-100 rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-5 h-5 text-gray-600">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21.75 8.25c0-2.485-2.015-4.5-4.5-4.5-1.74 0-3.24.99-4.02 2.43a4.48 4.48 0 0 0-4.02-2.43c-2.485 0-4.5 2.015-4.5 4.5 0 7.5 8.52 12 8.52 12s8.52-4.5 8.52-12Z" />
+                            </svg>
+                        </div>
+
+                        <h3 class="font-semibold text-lg text-gray-800">Nike 03 Air Force</h3>
+                        <p class="text-sm text-gray-400 mb-4">01 COLOR</p>
+
+                        <!-- Fixed Image Area -->
+                        <div class="h-56 flex items-center justify-center">
+                            <img src="./Images/Row1 Card1.png" class="max-h-full object-contain">
+                        </div>
+
+                        <!-- Price Row -->
+                        <div class="flex items-center justify-between mt-auto">
+                            <div>
+                                <p class="font-semibold text-gray-800">$134.00</p>
+                                <div class="flex items-center gap-1 text-sm text-gray-500">
+                                    <span class="text-yellow-500">★</span>
+                                    <span>4.5 (123)</span>
+                                </div>
+                            </div>
+
+                            <button
+                                class="px-6 py-2 rounded-full border border-gray-400 text-gray-700 hover:bg-white transition flex items-center gap-2">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- First Row Card 2-->
+                    <div class="bg-gray-200 rounded-2xl p-8 shadow-sm hover:shadow-md transition relative">
+
+                        <!-- Heart -->
+                        <div
+                            class="absolute top-6 right-6 w-9 h-9 bg-gray-100 rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-5 h-5 text-gray-600">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21.75 8.25c0-2.485-2.015-4.5-4.5-4.5-1.74 0-3.24.99-4.02 2.43a4.48 4.48 0 0 0-4.02-2.43c-2.485 0-4.5 2.015-4.5 4.5 0 7.5 8.52 12 8.52 12s8.52-4.5 8.52-12Z" />
+                            </svg>
+                        </div>
+
+                        <h3 class="font-semibold text-lg text-gray-800">Puma RS-X</h3>
+                        <p class="text-sm text-gray-400 mb-4">01 COLOR</p>
+
+                        <!-- Fixed Image Area -->
+                        <div class="h-56 flex items-center justify-center">
+                            <img src="./Images/Row1 Card2.png" class="max-h-full object-contain">
+                        </div>
+
+                        <!-- Price Row -->
+                        <div class="flex items-center justify-between mt-auto">
+                            <div>
+                                <p class="font-semibold text-gray-800">$134.00</p>
+                                <div class="flex items-center gap-1 text-sm text-gray-500">
+                                    <span class="text-yellow-500">★</span>
+                                    <span>4.5 (123)</span>
+                                </div>
+                            </div>
+
+                            <button
+                                class="px-6 py-2 rounded-full border border-gray-400 text-gray-700 hover:bg-white transition flex items-center gap-2">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- First Row Card 3-->
+                    <div class="bg-gray-200 rounded-2xl p-8 shadow-sm hover:shadow-md transition relative">
+
+                        <!-- Heart -->
+                        <div
+                            class="absolute top-6 right-6 w-9 h-9 bg-gray-100 rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-5 h-5 text-gray-600">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21.75 8.25c0-2.485-2.015-4.5-4.5-4.5-1.74 0-3.24.99-4.02 2.43a4.48 4.48 0 0 0-4.02-2.43c-2.485 0-4.5 2.015-4.5 4.5 0 7.5 8.52 12 8.52 12s8.52-4.5 8.52-12Z" />
+                            </svg>
+                        </div>
+
+                        <h3 class="font-semibold text-lg text-gray-800">Reebok Nano</h3>
+                        <p class="text-sm text-gray-400 mb-4">01 COLOR</p>
+
+                        <!-- Fixed Image Area -->
+                        <div class="h-56 flex items-center justify-center">
+                            <img src="./Images/Row1 Card3.png" class="max-h-full object-contain">
+                        </div>
+
+                        <!-- Price Row -->
+                        <div class="flex items-center justify-between mt-auto">
+                            <div>
+                                <p class="font-semibold text-gray-800">$134.00</p>
+                                <div class="flex items-center gap-1 text-sm text-gray-500">
+                                    <span class="text-yellow-500">★</span>
+                                    <span>4.5 (123)</span>
+                                </div>
+                            </div>
+
+                            <button
+                                class="px-6 py-2 rounded-full border border-gray-400 text-gray-700 hover:bg-white transition flex items-center gap-2">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Second Row Card 1-->
+                    <div class="bg-gray-200 rounded-2xl p-8 shadow-sm hover:shadow-md transition relative">
+
+                        <!-- Heart -->
+                        <div
+                            class="absolute top-6 right-6 w-9 h-9 bg-gray-100 rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-5 h-5 text-gray-600">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21.75 8.25c0-2.485-2.015-4.5-4.5-4.5-1.74 0-3.24.99-4.02 2.43a4.48 4.48 0 0 0-4.02-2.43c-2.485 0-4.5 2.015-4.5 4.5 0 7.5 8.52 12 8.52 12s8.52-4.5 8.52-12Z" />
+                            </svg>
+                        </div>
+
+                        <h3 class="font-semibold text-lg text-gray-800">Puma RS-X</h3>
+                        <p class="text-sm text-gray-400 mb-4">01 COLOR</p>
+
+                        <!-- Fixed Image Area -->
+                        <div class="h-56 flex items-center justify-center">
+                            <img src="./Images/Row1 Card2.png" class="max-h-full object-contain">
+                        </div>
+
+                        <!-- Price Row -->
+                        <div class="flex items-center justify-between mt-auto">
+                            <div>
+                                <p class="font-semibold text-gray-800">$134.00</p>
+                                <div class="flex items-center gap-1 text-sm text-gray-500">
+                                    <span class="text-yellow-500">★</span>
+                                    <span>4.5 (123)</span>
+                                </div>
+                            </div>
+
+                            <button
+                                class="px-6 py-2 rounded-full border border-gray-400 text-gray-700 hover:bg-white transition flex items-center gap-2">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Second Row Card 2-->
+                    <div class="bg-gray-200 rounded-2xl p-8 shadow-sm hover:shadow-md transition relative">
+
+                        <!-- Heart -->
+                        <div
+                            class="absolute top-6 right-6 w-9 h-9 bg-gray-100 rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-5 h-5 text-gray-600">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21.75 8.25c0-2.485-2.015-4.5-4.5-4.5-1.74 0-3.24.99-4.02 2.43a4.48 4.48 0 0 0-4.02-2.43c-2.485 0-4.5 2.015-4.5 4.5 0 7.5 8.52 12 8.52 12s8.52-4.5 8.52-12Z" />
+                            </svg>
+                        </div>
+
+                        <h3 class="font-semibold text-lg text-gray-800">Nike Zoom-X</h3>
+                        <p class="text-sm text-gray-400 mb-4">01 COLOR</p>
+
+                        <!-- Fixed Image Area -->
+                        <img src="./Images/Row2 Card2.png" class="mx-auto mb-20 w-40 object-contain" alt="Puma Suede">
+
+
+                        <!-- Price Row -->
+                        <div class="flex items-center justify-between mt-auto">
+                            <div>
+                                <p class="font-semibold text-gray-800">$189.00</p>
+                                <div class="flex items-center gap-1 text-sm text-gray-500">
+                                    <span class="text-yellow-500">★</span>
+                                    <span>4.5 (123)</span>
+                                </div>
+                            </div>
+
+                            <button
+                                class="px-6 py-2 rounded-full border border-gray-400 text-gray-700 hover:bg-white transition flex items-center gap-2">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Second Row Card 3-->
+                    <div class="bg-gray-200 rounded-2xl p-8 shadow-sm hover:shadow-md transition relative">
+
+                        <!-- Heart -->
+                        <div
+                            class="absolute top-6 right-6 w-9 h-9 bg-gray-100 rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-5 h-5 text-gray-600">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21.75 8.25c0-2.485-2.015-4.5-4.5-4.5-1.74 0-3.24.99-4.02 2.43a4.48 4.48 0 0 0-4.02-2.43c-2.485 0-4.5 2.015-4.5 4.5 0 7.5 8.52 12 8.52 12s8.52-4.5 8.52-12Z" />
+                            </svg>
+                        </div>
+
+                        <h3 class="font-semibold text-lg text-gray-800">Nike Dunk High</h3>
+                        <p class="text-sm text-gray-400 mb-4">01 COLOR</p>
+
+                        <!-- Fixed Image Area -->
+                        <img src="./Images/Row2 Card3.png" class="mx-auto mb-14 w-40 object-contain" alt="Puma Suede">
+
+                        <!-- Price Row -->
+                        <div class="flex items-center justify-between mt-auto">
+                            <div>
+                                <p class="font-semibold text-gray-800">$182.00</p>
+                                <div class="flex items-center gap-1 text-sm text-gray-500">
+                                    <span class="text-yellow-500">★</span>
+                                    <span>4.5 (123)</span>
+                                </div>
+                            </div>
+
+                            <button
+                                class="px-6 py-2 rounded-full border border-gray-400 text-gray-700 hover:bg-white transition flex items-center gap-2">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Third Row Card 1 -->
+                    <div class="bg-gray-200 rounded-2xl p-8 shadow-sm hover:shadow-md transition relative">
+
+                        <!-- Heart -->
+                        <div
+                            class="absolute top-6 right-6 w-9 h-9 bg-gray-100 rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-5 h-5 text-gray-600">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21.75 8.25c0-2.485-2.015-4.5-4.5-4.5-1.74 0-3.24.99-4.02 2.43a4.48 4.48 0 0 0-4.02-2.43c-2.485 0-4.5 2.015-4.5 4.5 0 7.5 8.52 12 8.52 12s8.52-4.5 8.52-12Z" />
+                            </svg>
+                        </div>
+
+                        <h3 class="font-semibold text-lg text-gray-800">Puma RS-X</h3>
+                        <p class="text-sm text-gray-400 mb-4">01 COLOR</p>
+
+                        <!-- Fixed Image Area -->
+                        <div class="h-56 flex items-center justify-center">
+                            <img src="./Images/Row1 Card2.png" class="max-h-full object-contain">
+                        </div>
+
+                        <!-- Price Row -->
+                        <div class="flex items-center justify-between mt-auto">
+                            <div>
+                                <p class="font-semibold text-gray-800">$134.00</p>
+                                <div class="flex items-center gap-1 text-sm text-gray-500">
+                                    <span class="text-yellow-500">★</span>
+                                    <span>4.5 (123)</span>
+                                </div>
+                            </div>
+
+                            <button
+                                class="px-6 py-2 rounded-full border border-gray-400 text-gray-700 hover:bg-white transition flex items-center gap-2">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Third Row Card 2 -->
+                    <div class="bg-gray-200 rounded-2xl p-8 shadow-sm hover:shadow-md transition relative">
+
+                        <!-- Heart -->
+                        <div
+                            class="absolute top-6 right-6 w-9 h-9 bg-gray-100 rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-5 h-5 text-gray-600">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21.75 8.25c0-2.485-2.015-4.5-4.5-4.5-1.74 0-3.24.99-4.02 2.43a4.48 4.48 0 0 0-4.02-2.43c-2.485 0-4.5 2.015-4.5 4.5 0 7.5 8.52 12 8.52 12s8.52-4.5 8.52-12Z" />
+                            </svg>
+                        </div>
+
+                        <h3 class="font-semibold text-lg text-gray-800">Nike 08 Air Force</h3>
+                        <p class="text-sm text-gray-400 mb-4">01 COLOR</p>
+
+                        <!-- Fixed Image Area -->
+                        <div class="h-56 flex items-center justify-center">
+                            <img src="./Images/Row3 Card2.png" class="mx-auto mb-14 w-40 object-contain"
+                                alt="Puma Suede">
+                        </div>
+
+                        <!-- Price Row -->
+                        <div class="flex items-center justify-between mt-auto">
+                            <div>
+                                <p class="font-semibold text-gray-800">$134.00</p>
+                                <div class="flex items-center gap-1 text-sm text-gray-500">
+                                    <span class="text-yellow-500">★</span>
+                                    <span>4.5 (123)</span>
+                                </div>
+                            </div>
+
+                            <button
+                                class="px-6 py-2 rounded-full border border-gray-400 text-gray-700 hover:bg-white transition flex items-center gap-2">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Third Row card 3 -->
+                    <div class="bg-gray-200 rounded-2xl p-8 shadow-sm hover:shadow-md transition relative">
+
+                        <!-- Heart -->
+                        <div
+                            class="absolute top-6 right-6 w-9 h-9 bg-gray-100 rounded-full flex items-center justify-center">
+                            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+                                stroke="currentColor" class="w-5 h-5 text-gray-600">
+                                <path stroke-linecap="round" stroke-linejoin="round"
+                                    d="M21.75 8.25c0-2.485-2.015-4.5-4.5-4.5-1.74 0-3.24.99-4.02 2.43a4.48 4.48 0 0 0-4.02-2.43c-2.485 0-4.5 2.015-4.5 4.5 0 7.5 8.52 12 8.52 12s8.52-4.5 8.52-12Z" />
+                            </svg>
+                        </div>
+
+                        <h3 class="font-semibold text-lg text-gray-800">Puma Suede</h3>
+                        <p class="text-sm text-gray-400 mb-4">01 COLOR</p>
+
+                        <!-- Fixed Image Area -->
+                        <div class="h-56 flex items-center justify-center">
+                            <img src="./Images/Puma Suede.png" class="mx-auto mb-12 w-40 object-contain"
+                                alt="Puma Suede">
+                        </div>
+
+                        <!-- Price Row -->
+                        <div class="flex items-center justify-between mt-auto">
+                            <div>
+                                <p class="font-semibold text-gray-800">$134.00</p>
+                                <div class="flex items-center gap-1 text-sm text-gray-500">
+                                    <span class="text-yellow-500">★</span>
+                                    <span>4.5 (123)</span>
+                                </div>
+                            </div>
+
+                            <button
+                                class="px-6 py-2 rounded-full border border-gray-400 text-gray-700 hover:bg-white transition flex items-center gap-2">
+                                Add to Cart
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Elegance Craft Banner -->
+        <section class="bg-[#F4F4F4] pt-12 pb-20">
+
+            <div class="max-w-7xl mx-auto px-8">
+
+                <div
+                    class="relative overflow-hidden h-[350px] px-24 bg-[#14423B] rounded-[40px] bg-[linear-gradient(rgba(255,255,255,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.04)_1px,transparent_1px)] bg-[size:30px_30px] [clip-path:polygon(0%_0%,100%_15%,100%_100%,0%_100%)]">
+
+                    <div class="relative z-10 h-full px-15 flex items-center">
+
+                        <!-- LEFT SHOE (smaller visual weight) -->
+                        <div class="w-[40%] flex items-end justify-start pt-16">
+                            <img src="./Images/Elegance.png" class="h-[380px]" alt="Shoe">
+                        </div>
+
+                        <!-- RIGHT CONTENT (dominant area) -->
+                        <div class="w-[65%] text-white pl-16">
+
+                            <h2 class="text-[56px] font-semibold leading-[1.1]">
+                                Elegance Craft <br>
+                                Accent <span class="text-orange-500">Shoes</span>
+                            </h2>
+
+                            <button
+                                class="mt-8 px-10 py-4 rounded-full bg-orange-500 text-white hover:bg-orange-600 transition">
+                                Explore More →
+                            </button>
+
+                        </div>
+                    </div>
+
+                    <!-- PRICE TAG -->
+                    <div class="absolute right-40 top-40 rotate-[-30deg] mb-2">
+                        <div class="relative bg-white px-10 py-3 rounded-xl shadow-lg">
+                            <span class="font-semibold text-gray-800">$89.99</span>
+
+                            <!-- Hanging string -->
+                            <div class="absolute -top-10 right-0 flex gap-3">
+                                <div class="w-[2px] h-9 bg-gray-300 rotate-[-5deg]"></div>
+                                <div class="w-[2px] h-9 bg-gray-300 rotate-[26deg]"></div>
+                                <div class="w-[2px] h-10 bg-gray-300 rotate-[40deg]"></div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!--  Footer -->
+    <footer class="bg-[#1F2524] text-white pt-20">
+
+        <!-- Top Section -->
+        <div class="max-w-7xl mx-auto px-6">
+
+            <div class="flex justify-between items-start mb-16">
+
+                <!-- Heading Left -->
+                <h2 class="text-4xl font-semibold leading-tight text-gray-200">
+                    Stay Updated, stay <br> connected
+                </h2>
+
+                <!-- Heading Right -->
+                <div class="w-[450px]">
+                    <h3 class="mb-4 text-gray-200 font-large">
+                        Get Our News Updates
+                    </h3>
+
+                    <div class="flex gap-3">
+                        <input type="email" placeholder="Enter Your email"
+                            class="flex-1 px-4 py-3 rounded-full bg-[#202C30] border border-[#2C3A36] text-sm placeholder-gray-400 outline-none">
+
+                        <button
+                            class="px-8 py-3 rounded-full bg-orange-600 hover:bg-orange-700 transition text-white text-sm font-medium">
+                            Subscribe
+                        </button>
+                    </div>
+
+                    <p class="text-xs text-gray-400 mt-3">
+                        By subscribing you agree to our
+                        <span class="underline cursor-pointer">privacy policy</span>
+                    </p>
+                </div>
+
+            </div>
+
+            <!-- Footer Grid -->
+            <div class="grid grid-cols-5 gap-16 pb-16">
+
+                <!-- Brand Column -->
+                <div>
+                    <div class="flex items-center gap-3 mb-4">
+                        <div class="w-8 h-8 bg-orange-500 rounded-full flex items-center justify-center">
+                            <img src="./Images/sneaker 1.png" class="w-4 h-4">
+                        </div>
+                        <span class="text-white font-semibold text-lg">SoleMate</span>
+                    </div>
+
+                    <p class="text-gray-400 text-sm leading-relaxed mb-6">
+                        Seamless transactions, personalized insights, and innovative
+                        solutions for a smarter tomorrow.
+                    </p>
+
+                    <!-- Social Icons -->
+                    <div class="flex gap-4 text-2xl">
+                        <i class="fa-brands fa-facebook-f text-[#0A1412]"></i>
+                        <i class="fa-brands fa-twitter text-[#0A1412]"></i>
+                        <i class="fa-brands fa-instagram text-[#0A1412]"></i>
+                    </div>
+                </div>
+
+                <!-- About Section -->
+                <div>
+                    <h4 class="font-medium mb-4">About</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li>Company</li>
+                        <li>Leadership</li>
+                        <li>Press</li>
+                        <li>Careers</li>
+                    </ul>
+                </div>
+
+                <!-- Help -->
+                <div>
+                    <h4 class="font-medium mb-4">Help</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li>Help Center</li>
+                        <li>Support team</li>
+                        <li>Community</li>
+                        <li>Privacy Policy</li>
+                    </ul>
+                </div>
+
+                <!-- Products -->
+                <div>
+                    <h4 class="font-medium mb-4">Products</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li>Overview</li>
+                        <li>Business Account</li>
+                        <li>Credit Card</li>
+                        <li>Financial Modeling</li>
+                    </ul>
+                </div>
+
+                <!-- Company -->
+                <div>
+                    <h4 class="font-medium mb-4">Company</h4>
+                    <ul class="space-y-3 text-sm text-gray-400">
+                        <li>About Fanwise</li>
+                        <li>Contact</li>
+                        <li>News & Blog</li>
+                    </ul>
+                </div>
+
+            </div>
+
+        </div>
+
+        <!-- Bottom Bar -->
+        <div class="bg-[#0A1412] py-8 text-center text-sm text-gray-500">
+            © SoleMate Copyright 2025. All Rights Reserved
+        </div>
+    </footer>
+
+    <!-- Javascript -->
+    <script src="./js/main.js"></script>
+</body>
+
+</html>
